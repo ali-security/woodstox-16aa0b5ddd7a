@@ -4,9 +4,4 @@ jdk:
   - openjdk8
   - openjdk11
 
-branches:
-  only:
-    - master
-    - "5.3"
-
 script: mvn -B clean verify
